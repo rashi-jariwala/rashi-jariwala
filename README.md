@@ -14,7 +14,7 @@ Building enterprise AI solutions using Generative AI, Advanced RAG, Agentic AI, 
 
 ## 🚀 About Me
 
-* 💼 3.7+ years of experience in AI/ML and Data Science
+* 💼 4+ years of experience in AI/ML and Data Science
 * 🤖 Specialized in Generative AI, Advanced RAG, and Agentic AI
 * 🧠 Experienced in LLMs, prompt engineering, embeddings, hybrid retrieval, reranking, and LLM evaluation
 * 🔄 Experienced in building Agentic AI and multi-agent workflows using tool/function calling, orchestration, planning, memory, and human-in-the-loop workflows
@@ -208,14 +208,16 @@ Experienced in:
 
 ## 🌟 Featured Projects
 
-### 🤖 AI-Powered Multi-Agent Loan Origination & Credit Assessment Platform
+### 🤖 Agentic AI Platform for Healthcare Claims Investigation
 
-**Agentic AI | Multi-Agent AI | RAG | Machine Learning**
+**Generative AI, Agentic AI, LangGraph, LangChain**
 
-- Designed a multi-agent loan workflow coordinated by a Supervisor Agent across document processing, KYC, credit data, risk assessment, policy/RAG, and underwriting agents.
-- Implemented document classification and extraction, KYC verification, authorized credit-data retrieval, financial feature preparation, and ML-based risk scoring.
-- Built Policy/RAG Agent to retrieve lending rules, eligibility criteria, terms, and exceptions and provide grounded evidence to the Decision Agent.
-- Implemented tool/function calling, RBAC, document authorization, human approval, audit logging, and controlled workflow execution.
+- Designed a LangGraph-based multi-agent architecture to coordinate policy, document, medical, billing and
+risk investigations for health-insurance claims.
+- Implemented Agentic RAG using structure-aware policy processing, hybrid retrieval, metadata filtering,
+Reciprocal Rank Fusion and cross-encoder reranking.
+- Defined structured agent outputs, evidence-confidence checks, bounded re-planning and human-review
+routing for controlled recommendations.
 
 ---
 
@@ -241,14 +243,17 @@ Experienced in:
 
 ---
 
-### 🏨 Voice-Based Hotel Operations Assistant
+### 🏨AI Voice-Based Interview System  
 
-**Voice AI | NLP | BERT | Transformers | RAG | Agentic AI**
+**NLP, BERT, Transformers, Speech-to-Text, Text-to-Speech, SQL, REST APIs**
 
-- Developed a voice-first assistant for hotel staff to receive housekeeping tasks, check live room status, find eligible rooms, and access operational guidance.
-- Implemented Speech-to-Text, intent classification, entity extraction, and agent routing across RAG, SQL/API tools, and Text-to-Speech workflows.
-- Applied BERT/Transformer models for intent and entity understanding and integrated hotel room, housekeeping, and maintenance APIs.
-- Implemented RBAC, action authorization, confirmation controls, audit logging, and secure operational workflows.
+- Built a voice-based AI interview system for conducting technical interviews and enabling natural-language
+interaction between candidates and the virtual interviewer.
+- Implemented Speech-to-Text, Text-to-Speech, intent classification, entity extraction,
+BERT/Transformer-based NLP, and conversational workflows for processing candidate responses and
+interview questions.
+- Integrated SQL and REST APIs for candidate management, question banks, interview sessions, response
+storage, scoring, and interview history
 
 ---
 
