@@ -14,7 +14,7 @@ Building enterprise AI solutions using Generative AI, Advanced RAG, Agentic AI, 
 
 ## 🚀 About Me
 
-* 💼 4+ years of experience in AI/ML and Data Science
+* 💼 4 years of experience in AI/ML and Data Science
 * 🤖 Specialized in Generative AI, Advanced RAG, and Agentic AI
 * 🧠 Experienced in LLMs, prompt engineering, embeddings, hybrid retrieval, reranking, and LLM evaluation
 * 🔄 Experienced in building Agentic AI and multi-agent workflows using tool/function calling, orchestration, planning, memory, and human-in-the-loop workflows
@@ -232,16 +232,6 @@ routing for controlled recommendations.
 
 ---
 
-### 📄 Intelligent Document Q&A & Extraction System
-
-**NLP | BERT | Transformers | Document AI | RAG**
-
-- Developed an intelligent document-processing platform for document classification, field extraction, confidence scoring, human review, and AI-powered Q&A.
-- Implemented OCR/text extraction, BERT/Transformer-based classification, structured extraction, metadata enrichment, and reviewer feedback workflows.
-- Built RAG capabilities using embeddings and vector/hybrid search for semantic document Q&A, historical search, and document comparison.
-- Integrated document metadata, extracted fields, review status, and authorization controls to support secure document retrieval.
-
----
 
 ### 🏨AI Voice-Based Interview System  
 
@@ -254,6 +244,17 @@ BERT/Transformer-based NLP, and conversational workflows for processing candidat
 interview questions.
 - Integrated SQL and REST APIs for candidate management, question banks, interview sessions, response
 storage, scoring, and interview history
+
+---
+
+### 📄 Intelligent Document Q&A & Extraction System
+
+**NLP | BERT | Transformers | Document AI | RAG**
+
+- Developed an intelligent document-processing platform for document classification, field extraction, confidence scoring, human review, and AI-powered Q&A.
+- Implemented OCR/text extraction, BERT/Transformer-based classification, structured extraction, metadata enrichment, and reviewer feedback workflows.
+- Built RAG capabilities using embeddings and vector/hybrid search for semantic document Q&A, historical search, and document comparison.
+- Integrated document metadata, extracted fields, review status, and authorization controls to support secure document retrieval.
 
 ---
 
